@@ -12,7 +12,7 @@ CREATE TABLE version (sf__id TEXT NOT NULL) STRICT;
 INSERT INTO
   version
 VALUES
-  ('v0.5.1');
+  ('v0.5.2');
 
 -- Metadata start
 CREATE TABLE metadata (
@@ -658,7 +658,8 @@ VALUES
   ('REJECTED'),
   ('DOUBTFUL'),
   ('MANUSCRIPT'),
-  ('CHRESONYM');
+  ('CHRESONYM'),
+  ('ORTHOGRAPHIC_VARIANT');
 
 CREATE TABLE reference_type(col__id TEXT PRIMARY KEY) STRICT;
 
